@@ -1,0 +1,250 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Government-style design system inspired by mygov.in
+All colors MUST be HSL - Indian tricolor theme with professional government styling
+*/
+
+@layer base {
+  :root {
+    /* Base colors - Clean government palette */
+    --background: 252 252 252;
+    --foreground: 30 30 30;
+
+    /* Indian Government Colors - Flat Design */
+    --saffron: 25 95% 53%;
+    --saffron-light: 25 100% 97%;
+    --green-govt: 120 100% 27%;
+    --green-light: 120 60% 95%;
+    --navy-govt: 220 85% 20%;
+    --navy-light: 220 60% 95%;
+
+    /* Card system - Clean and flat */
+    --card: 0 0% 100%;
+    --card-foreground: 30 30 30;
+    --card-hover: 0 0% 98%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 30 30;
+
+    /* Primary - Navy for authority and trust */
+    --primary: 220 85% 20%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 220 85% 15%;
+
+    /* Secondary - Clean saffron */
+    --secondary: 25 95% 53%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 25 95% 48%;
+
+    /* Success - Government green */
+    --success: 120 100% 27%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 120 60% 95%;
+
+    /* Muted tones - Government grey */
+    --muted: 210 15% 96%;
+    --muted-foreground: 210 10% 40%;
+
+    /* Accent - Very light saffron */
+    --accent: 25 60% 96%;
+    --accent-foreground: 25 85% 25%;
+
+    --destructive: 0 85% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 15% 88%;
+    --input: 210 15% 95%;
+    --ring: 220 85% 20%;
+
+    --radius: 0.375rem;
+
+    /* Government-specific effects - Subtle and professional */
+    --gradient-tricolor: linear-gradient(135deg, hsl(25 95% 53%) 0%, hsl(0 0% 100%) 50%, hsl(120 100% 27%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(220 85% 20%) 0%, hsl(220 85% 25%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 100%) 0%, hsl(210 15% 98%) 100%);
+    
+    /* Clean shadows - Government standard */
+    --shadow-govt: 0 2px 10px hsl(210 10% 40% / 0.1);
+    --shadow-card: 0 1px 3px hsl(210 10% 40% / 0.08);
+    --shadow-elevated: 0 4px 20px hsl(210 10% 40% / 0.12);
+
+    /* Clean animations */
+    --transition-smooth: all 0.2s ease-out;
+    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode colors for government theme */
+    --background: 220 20% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 220 20% 10%;
+    --card-foreground: 0 0% 95%;
+    --card-hover: 220 20% 12%;
+
+    --popover: 220 20% 10%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 25 100% 60%;
+    --primary-foreground: 220 20% 8%;
+    --primary-hover: 25 100% 55%;
+
+    --secondary: 220 60% 25%;
+    --secondary-foreground: 0 0% 95%;
+    --secondary-hover: 220 60% 20%;
+
+    --success: 120 100% 35%;
+    --success-foreground: 0 0% 95%;
+    --success-light: 120 100% 15%;
+
+    --muted: 220 20% 15%;
+    --muted-foreground: 220 20% 65%;
+
+    --accent: 220 20% 15%;
+    --accent-foreground: 0 0% 95%;
+
+    --destructive: 0 70% 60%;
+    --destructive-foreground: 0 0% 95%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 15%;
+    --ring: 25 100% 60%;
+
+    /* Dark mode gradients */
+    --gradient-tricolor: linear-gradient(135deg, hsl(25 100% 50%) 0%, hsl(220 20% 15%) 50%, hsl(120 100% 25%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(220 60% 25%) 0%, hsl(220 60% 35%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(220 20% 10%) 0%, hsl(220 20% 12%) 100%);
+    
+    /* Dark mode shadows */
+    --shadow-govt: 0 4px 20px hsl(0 0% 0% / 0.4);
+    --shadow-card: 0 2px 10px hsl(0 0% 0% / 0.3);
+    --shadow-elevated: 0 8px 30px hsl(0 0% 0% / 0.5);
+    
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-govt govt-cursor;
+  }
+
+  /* Government Typography */
+  .govt-heading {
+    @apply font-govt font-semibold tracking-wide;
+  }
+  
+  .govt-text {
+    @apply font-govt leading-relaxed;
+  }
+
+  /* Interactive Elements */
+  .govt-interactive {
+    @apply transition-all duration-300 transform hover:scale-105 hover:shadow-lg;
+  }
+
+  .govt-card {
+    @apply bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-all duration-300;
+  }
+
+  /* Custom Animations */
+  .flag-animate {
+    background: linear-gradient(45deg, #FF9933 33%, #FFFFFF 33%, #FFFFFF 66%, #138808 66%);
+    background-size: 200% 200%;
+    animation: flag-gradient 4s ease-in-out infinite;
+  }
+
+  /* Live Indian Flag Background */
+  .live-flag-bg {
+    background: linear-gradient(
+      0deg,
+      #FF9933 0% 33.33%,
+      #FFFFFF 33.33% 66.66%,
+      #138808 66.66% 100%
+    );
+    background-size: 100% 300%;
+    animation: flag-wave 8s ease-in-out infinite;
+  }
+
+  @keyframes flag-wave {
+    0%, 100% { 
+      background-position: 0% 0%;
+      transform: translateY(0px) skewX(0deg);
+    }
+    25% { 
+      background-position: 0% -10%;
+      transform: translateY(2px) skewX(1deg);
+    }
+    50% { 
+      background-position: 0% -20%;
+      transform: translateY(0px) skewX(0deg);
+    }
+    75% { 
+      background-position: 0% -10%;
+      transform: translateY(-2px) skewX(-1deg);
+    }
+  }
+
+  @keyframes flag-gradient {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+
+  /* Pulse glow effect */
+  @keyframes pulse-glow {
+    0%, 100% { 
+      box-shadow: 0 0 20px hsl(25 95% 53% / 0.3);
+      transform: scale(1);
+    }
+    50% { 
+      box-shadow: 0 0 30px hsl(25 95% 53% / 0.5);
+      transform: scale(1.02);
+    }
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 3s ease-in-out infinite;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 10px rgba(255, 153, 51, 0.3);
+  }
+
+  /* Enhanced Indian Flag Cursor */
+  .govt-cursor {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='14' viewBox='0 0 20 14'%3E%3Crect x='0' y='0' width='20' height='4.67' fill='%23FF9933'/%3E%3Crect x='0' y='4.67' width='20' height='4.67' fill='%23FFFFFF'/%3E%3Crect x='0' y='9.33' width='20' height='4.67' fill='%23138808'/%3E%3Ccircle cx='10' cy='7' r='2' fill='none' stroke='%23000080' stroke-width='0.5'/%3E%3C/svg%3E") 10 7, auto;
+  }
+
+  /* Sparkle Animation */
+  @keyframes sparkle {
+    0%, 100% { opacity: 0; transform: scale(0) rotate(0deg); }
+    50% { opacity: 1; transform: scale(1) rotate(180deg); }
+  }
+
+  /* Responsive Text */
+  @media (max-width: 768px) {
+    .responsive-text {
+      @apply text-sm;
+    }
+  }
+}
