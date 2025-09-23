@@ -1,0 +1,14 @@
+[project]
+name = "government-complaint-bot"
+version = "1.0.0"
+description = "A Telegram bot for government complaint management"
+requires-python = ">=3.11"
+dependencies = [
+    "gspread>=6.2.1",
+    "python-telegram-bot>=22.0",
+    "python-dotenv>=1.0.1"
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
